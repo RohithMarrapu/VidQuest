@@ -23,7 +23,7 @@ WHISPER_COMPUTE_TYPE = "int8_float32"
 BLIP_MODEL_NAME = "Salesforce/blip-image-captioning-base"
 CAPTION_DEVICE = "cpu"  
 
-GENAI_API_KEY = os.getenv("GENAI_API_KEY", "AIzaSyBpH4axfoq68Uzuhn2Gpki2GGteCWyRTyo")
+GENAI_API_KEY = os.getenv("GENAI_API_KEY", "your-api-key")
 genai.configure(api_key=GENAI_API_KEY)
 
 # ==============================
@@ -384,3 +384,4 @@ with gr.Blocks() as demo:
     send_button.click(chat_handler, inputs=[query_box, chatbot], outputs=chatbot)
 
 demo.launch()
+
